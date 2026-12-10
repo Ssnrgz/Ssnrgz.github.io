@@ -1,17 +1,18 @@
 const translations = {
   tr: {
     'nav.domains': 'Uzmanlıklar',
+    'nav.experience': 'Deneyim',
     'nav.projects': 'Projeler',
     'nav.stack': 'Teknolojiler',
     'nav.contact': 'İletişim',
-    'hero.badge': 'ROS 2 • Otonom Sistemler • Görüntü İşleme',
+    'hero.badge': 'ROS 2 • Otonom Sistemler • Sensör Füzyonu & Yapay Zeka',
     'hero.subtitle':
-      'Otonom araçlar, 3B LiDAR algılama boru hatları, gerçek zamanlı bilgisayarlı görü ve modern yazılım sistemleri üzerine çalışan mühendis.',
+      'Otonom kara araçları, GNSS-bağımsız navigasyon, 3B LiDAR algılama (ROS 2 Humble & PCL), EKF sensör füzyonu ve gerçek zamanlı bilgisayarlı görü üzerine çalışan yapay zeka & robotik yazılım mühendisi.',
     'hero.ctaProjects': 'Projeleri İncele',
-    'hero.m1': 'Humble & PCL',
+    'hero.m1': 'Humble, Nav2 & PCL',
     'hero.m2': 'Gerçek Zamanlı Sistemler',
-    'hero.m3': 'Algılama & Takip',
-    'hero.cardRole': 'Robotik & Yazılım Geliştirici',
+    'hero.m3': 'Sensör Füzyonu & CV',
+    'hero.cardRole': 'Yapay Zeka & Robotik Yazılım Mühendisi',
     'domains.tag': '01 // UZMANLIK ALANLARI',
     'domains.title': 'Odaklandığım Mühendislik Alanları',
     'domains.d1Title': 'Otonom Sistemler & ROS 2',
@@ -22,15 +23,36 @@ const translations = {
       'YOLOv11 ile gerçek zamanlı nesne tespiti, C++ / Python tabanlı görüntü işleme, şerit ve renk takibi algoritmaları.',
     'domains.d3Title': 'Sistem Programlama & Linux',
     'domains.d3Desc':
-      'Modern C++, CMake/Colcon derleme sistemleri, düşük gecikmeli veri işleme boru hatları ve Ubuntu Linux geliştirme ortamları.',
-    'domains.d4Title': 'Web & Sunucusuz Uygulamalar',
+      'Modern C++17, CMake/Colcon derleme sistemleri, Docker konteynerleri, düşük gecikmeli veri işleme boru hatları ve Ubuntu Linux geliştirme ortamları.',
+    'domains.d4Title': 'Web & Kurumsal Uygulamalar',
     'domains.d4Desc':
-      'React, modern JavaScript ve Firebase REST API ile hızlı, kullanıcı odaklı web arayüzleri ve ortak çalışma araçları.',
-    'projects.tag': '02 // AÇIK KAYNAK PROJELER',
-    'projects.title': 'Öne Çıkan GitHub Repoları',
+      'Python Flask, PostgreSQL, React ve modern JavaScript ile yüksek performanslı full-stack web platformları ve CAD görüntüleyici entegrasyonları.',
+    'experience.tag': '02 // DENEYİM & LİDERLİK',
+    'experience.title': 'Deneyim & Takım Liderliği',
+    'experience.e1Org': 'Kapsül RACLAB SIGUN — TEKNOFEST Otonom Araç Takımı',
+    'experience.e1Role': 'Kaptan Yardımcısı & Yapay Zeka Yazılım Mühendisi',
+    'experience.e1Desc':
+      'Özel YOLO trafik işareti tespit boru hattı, 3B LiDAR engel sınıflandırma, ROS 2 SLAM harita optimizasyonu ve Gazebo simülasyonundan gerçek araca (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC) entegrasyon.',
+    'experience.e2Role': 'Yazılım Mühendisliği Stajyeri (Yaz 2026)',
+    'experience.e2Desc':
+      'MECNET kurumsal web platformu için Python Flask, PostgreSQL ve JavaScript ile full-stack modüller geliştirdim; tarayıcı tabanlı 2B DXF ve 3B STEP CAD görüntüleyicilerini entegre ettim.',
+    'projects.tag': '03 // PROJELER',
+    'projects.title': 'Öne Çıkan Sistemler & GitHub Repoları',
     'projects.fAll': 'Tümü',
-    'projects.fRobotics': 'Robotik & CV',
-    'projects.fWeb': 'Web',
+    'projects.fRobotics': 'Robotik & Otonomi',
+    'projects.fAi': 'Yapay Zeka & CV',
+    'projects.fWeb': 'Web & Sistem',
+    'projects.badgeThesis': 'Bitirme Projesi',
+    'projects.badgeSim': 'Simülasyon',
+    'projects.caseStudy': 'Sistem Mimarisi',
+    'projects.c1Title': 'GNSS-Denied Otonom Navigasyon & Spoofing Tespiti',
+    'projects.c1Desc':
+      "ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ve Semantic SLAM'e otonom geçiş yapan navigasyon mimarisi.",
+    'projects.c1Foot': 'Bitirme Projesi • Vaka Çalışması',
+    'projects.c2Title': 'Otonom Fabrika Güvenlik Robotu (Neor Mini Ackermann)',
+    'projects.c2Desc':
+      'ROS 2 Humble ve Gazebo 11 ortamında SLAM Toolbox haritalama, 44 noktalı Nav2 otonom devriye rotası ve C++17 tabanlı LiDAR-kamera dinamik engel tespiti.',
+    'projects.c2Foot': 'Simülasyon • Vaka Çalışması',
     'projects.viewRepo': 'Repoyu İncele →',
     'projects.p1Desc':
       'ROS 2 Humble & PCL tabanlı modüler 3B LiDAR filtreleme düğümü. Eğim telafisi, LiDAR yüksekliğine göre zemin/tavan kesme, ego-box, menzil, Voxel Grid, SOR ve dinamik parametre doğrulama içerir.',
@@ -44,30 +66,31 @@ const translations = {
       'İki kişi için tasarlanmış, Firebase REST API kullanan sunucusuz (serverless) dijital ortak ajanda ve hafıza merkezi.',
     'projects.p6Desc':
       'Modern bileşen mimarisi, durum yönetimi ve etkileşimli arayüz pratiklerini içeren React frontend projeleri koleksiyonu.',
-    'stack.tag': '03 // TEKNOLOJİ YIĞINI',
+    'stack.tag': '04 // TEKNOLOJİ YIĞINI',
     'stack.title': 'Araçlar & Teknolojiler',
-    'stack.g1': 'Robotik & Algılama',
-    'stack.g2': 'Diller & Bilgisayarlı Görü',
-    'stack.g3': 'Web & Platform',
-    'contact.tag': '04 // İLETİŞİM',
+    'stack.g1': 'Robotik & Otonomi',
+    'stack.g2': 'Yapay Zeka & Sistem',
+    'stack.g3': 'Web & Veri',
+    'contact.tag': '05 // İLETİŞİM',
     'contact.title': 'Birlikte Çalışalım',
     'contact.desc':
-      'Otonom sistemler, robotik projeler veya yazılım iş birlikleri için bana GitHub ya da e-posta üzerinden ulaşabilirsiniz.',
+      'Otonom sistemler, robotik projeler veya yazılım iş birlikleri için bana GitHub, LinkedIn, Medium ya da e-posta üzerinden ulaşabilirsiniz.',
     'contact.copied': 'E-posta kopyalandı!'
   },
   en: {
     'nav.domains': 'Domains',
+    'nav.experience': 'Experience',
     'nav.projects': 'Projects',
     'nav.stack': 'Tech Stack',
     'nav.contact': 'Contact',
-    'hero.badge': 'ROS 2 • Autonomous Systems • Computer Vision',
+    'hero.badge': 'ROS 2 • Autonomous Systems • Sensor Fusion & AI',
     'hero.subtitle':
-      'Engineer focused on autonomous vehicles, 3D LiDAR perception pipelines, real-time computer vision, and modern software systems.',
+      'AI & Robotics Software Engineer focused on autonomous ground vehicles, GNSS-denied navigation, 3D LiDAR perception (ROS 2 Humble & PCL), EKF sensor fusion, and real-time computer vision.',
     'hero.ctaProjects': 'Explore Projects',
-    'hero.m1': 'Humble & PCL',
+    'hero.m1': 'Humble, Nav2 & PCL',
     'hero.m2': 'Real-Time Systems',
-    'hero.m3': 'Detection & Tracking',
-    'hero.cardRole': 'Robotics & Software Engineer',
+    'hero.m3': 'Sensor Fusion & CV',
+    'hero.cardRole': 'AI & Robotics Software Engineer',
     'domains.tag': '01 // CORE DOMAINS',
     'domains.title': 'Engineering Focus Areas',
     'domains.d1Title': 'Autonomous Systems & ROS 2',
@@ -78,15 +101,36 @@ const translations = {
       'Real-time object detection with YOLOv11, C++ / Python vision pipelines, and autonomous line & color tracking algorithms.',
     'domains.d3Title': 'Systems Programming & Linux',
     'domains.d3Desc':
-      'Modern C++, CMake/Colcon build workflows, low-latency data pipelines, and Ubuntu Linux robotics environments.',
-    'domains.d4Title': 'Web & Serverless Apps',
+      'Modern C++17, CMake/Colcon build workflows, Docker containers, low-latency data pipelines, and Ubuntu Linux robotics environments.',
+    'domains.d4Title': 'Web & Enterprise Apps',
     'domains.d4Desc':
-      'Fast, user-focused web interfaces and collaborative applications built with React, modern JavaScript, and Firebase REST API.',
-    'projects.tag': '02 // OPEN SOURCE',
-    'projects.title': 'Featured GitHub Repositories',
+      'High-performance full-stack web platforms and browser-based CAD viewer integrations built with Python Flask, PostgreSQL, React, and modern JavaScript.',
+    'experience.tag': '02 // EXPERIENCE & LEADERSHIP',
+    'experience.title': 'Experience & Team Leadership',
+    'experience.e1Org': 'Kapsül RACLAB SIGUN — TEKNOFEST Autonomous Vehicle Team',
+    'experience.e1Role': 'Vice-Captain & AI Software Engineer',
+    'experience.e1Desc':
+      'Custom YOLO traffic sign detection pipeline, 3D LiDAR obstacle classification, ROS 2 SLAM map optimization, and Gazebo-to-real-vehicle integration (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC).',
+    'experience.e2Role': 'Software Engineering Intern (Summer 2026)',
+    'experience.e2Desc':
+      'Developed full-stack enterprise modules for the MECNET platform using Python Flask, PostgreSQL, and JavaScript, including browser-based 2D DXF and 3D STEP CAD viewers.',
+    'projects.tag': '03 // PROJECTS',
+    'projects.title': 'Featured Systems & GitHub Repositories',
     'projects.fAll': 'All',
-    'projects.fRobotics': 'Robotics & CV',
-    'projects.fWeb': 'Web',
+    'projects.fRobotics': 'Robotics & Autonomy',
+    'projects.fAi': 'AI & CV',
+    'projects.fWeb': 'Web & Systems',
+    'projects.badgeThesis': 'Senior Thesis',
+    'projects.badgeSim': 'Simulation',
+    'projects.caseStudy': 'System Architecture',
+    'projects.c1Title': 'GNSS-Denied Autonomous Navigation & Spoofing Detection',
+    'projects.c1Desc':
+      'Resilient navigation architecture on ROS 2 Humble & Docker featuring real-time ML-based GNSS trust scoring and seamless failover to LiDAR + EKF sensor fusion and Semantic SLAM.',
+    'projects.c1Foot': 'Senior Thesis • Case Study',
+    'projects.c2Title': 'Autonomous Factory Security Robot (Neor Mini Ackermann)',
+    'projects.c2Desc':
+      'SLAM Toolbox mapping, 44-waypoint Nav2 autonomous patrolling, and C++17 LiDAR-camera dynamic obstacle detection on the Neor Mini Ackermann platform in Gazebo 11.',
+    'projects.c2Foot': 'Simulation • Case Study',
     'projects.viewRepo': 'View Repository →',
     'projects.p1Desc':
       'Modular ROS 2 Humble & PCL 3D LiDAR filtering node featuring tilt compensation, height-based ground/ceiling removal, ego-box crop, range filtering, Voxel Grid, SOR, and runtime parameter validation.',
@@ -100,15 +144,15 @@ const translations = {
       'Serverless digital shared planner and memory hub designed for two people, backed by the Firebase REST API.',
     'projects.p6Desc':
       'Collection of React frontend applications exploring modern component architecture, state management, and interactive UI patterns.',
-    'stack.tag': '03 // TECH STACK',
+    'stack.tag': '04 // TECH STACK',
     'stack.title': 'Tools & Technologies',
-    'stack.g1': 'Robotics & Perception',
-    'stack.g2': 'Languages & Computer Vision',
-    'stack.g3': 'Web & Platform',
-    'contact.tag': '04 // CONTACT',
+    'stack.g1': 'Robotics & Autonomy',
+    'stack.g2': 'AI & Systems',
+    'stack.g3': 'Web & Data',
+    'contact.tag': '05 // CONTACT',
     'contact.title': "Let's Build Together",
     'contact.desc':
-      'Reach out via GitHub or email for autonomous systems, robotics collaborations, or software engineering opportunities.',
+      'Reach out via GitHub, LinkedIn, Medium, or email for autonomous systems, robotics collaborations, or software engineering opportunities.',
     'contact.copied': 'Email copied!'
   }
 };
@@ -137,7 +181,7 @@ document.querySelectorAll('.lang-btn').forEach((btn) => {
   btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
 });
 
-// Project category filtering
+// Multi-category project filtering
 document.querySelectorAll('.filter-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     const filter = btn.dataset.filter;
@@ -145,7 +189,8 @@ document.querySelectorAll('.filter-btn').forEach((btn) => {
     btn.classList.add('active');
 
     document.querySelectorAll('.project-card').forEach((card) => {
-      const match = filter === 'all' || card.dataset.category === filter;
+      const categories = (card.dataset.categories || '').split(/\s+/).filter(Boolean);
+      const match = filter === 'all' || categories.includes(filter);
       card.classList.toggle('hidden', !match);
     });
   });

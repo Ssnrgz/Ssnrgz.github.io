@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Şevval Eymen Nergiz | Robotics &amp; Software Engineering</title>
-  <meta name="description" content="Şevval Eymen Nergiz — Robotics, Autonomous Systems (ROS 2, PCL, Computer Vision) and Software Engineering Portfolio." />
-  <meta property="og:title" content="Şevval Eymen Nergiz — Robotics &amp; Software Portfolio" />
-  <meta property="og:description" content="ROS 2 Humble, LiDAR Perception, Computer Vision (YOLOv11), C++, Python &amp; Web Engineering." />
+  <title>Şevval Eymen Nergiz | AI &amp; Robotics Software Engineering</title>
+  <meta name="description" content="Şevval Eymen Nergiz — AI &amp; Robotics Software Engineer focused on autonomous ground vehicles, GNSS-denied navigation, 3D LiDAR perception (ROS 2 Humble &amp; PCL), EKF sensor fusion, and computer vision." />
+  <meta property="og:title" content="Şevval Eymen Nergiz — AI &amp; Robotics Software Portfolio" />
+  <meta property="og:description" content="ROS 2 Humble, GNSS-Denied Navigation, LiDAR Perception (PCL), EKF Sensor Fusion, YOLOv11 &amp; Full-Stack Systems." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ssnrgz.github.io" />
 
@@ -28,6 +28,7 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#domains" data-i18n="nav.domains">Uzmanlıklar</a>
+        <a href="#experience" data-i18n="nav.experience">Deneyim</a>
         <a href="#projects" data-i18n="nav.projects">Projeler</a>
         <a href="#stack" data-i18n="nav.stack">Teknolojiler</a>
         <a href="#contact" data-i18n="nav.contact">İletişim</a>
@@ -49,7 +50,7 @@
         <div class="hero-content">
           <div class="status-pill">
             <span class="pulse-dot"></span>
-            <span data-i18n="hero.badge">ROS 2 • Otonom Sistemler • Görüntü İşleme</span>
+            <span data-i18n="hero.badge">ROS 2 • Otonom Sistemler • Sensör Füzyonu &amp; Yapay Zeka</span>
           </div>
 
           <h1 class="hero-title">
@@ -57,7 +58,7 @@
           </h1>
 
           <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Otonom araçlar, 3B LiDAR algılama boru hatları, gerçek zamanlı bilgisayarlı görü ve modern yazılım sistemleri üzerine çalışan mühendis.
+            Otonom kara araçları, GNSS-bağımsız navigasyon, 3B LiDAR algılama (ROS 2 Humble &amp; PCL), EKF sensör füzyonu ve gerçek zamanlı bilgisayarlı görü üzerine çalışan yapay zeka &amp; robotik yazılım mühendisi.
           </p>
 
           <div class="hero-cta">
@@ -71,15 +72,15 @@
           <div class="hero-metrics">
             <div class="metric">
               <span class="metric-value">ROS 2</span>
-              <span class="metric-label" data-i18n="hero.m1">Humble &amp; PCL</span>
+              <span class="metric-label" data-i18n="hero.m1">Humble, Nav2 &amp; PCL</span>
             </div>
             <div class="metric">
-              <span class="metric-value">C++ / Py</span>
+              <span class="metric-value">C++17 / Py</span>
               <span class="metric-label" data-i18n="hero.m2">Gerçek Zamanlı Sistemler</span>
             </div>
             <div class="metric">
-              <span class="metric-value">YOLO &amp; CV</span>
-              <span class="metric-label" data-i18n="hero.m3">Algılama &amp; Takip</span>
+              <span class="metric-value">EKF &amp; YOLO</span>
+              <span class="metric-label" data-i18n="hero.m3">Sensör Füzyonu &amp; CV</span>
             </div>
           </div>
         </div>
@@ -101,19 +102,21 @@
             />
             <div>
               <div class="profile-handle">@Ssnrgz</div>
-              <div class="profile-role" data-i18n="hero.cardRole">Robotik &amp; Yazılım Geliştirici</div>
+              <div class="profile-role" data-i18n="hero.cardRole">Yapay Zeka &amp; Robotik Yazılım Mühendisi</div>
             </div>
           </div>
           <pre class="terminal-code"><code><span class="c-muted">$</span> <span class="c-cyan">ros2</span> node info /ssnrgz
-<span class="c-green">focus:</span>   [autonomous_driving, lidar_pcl, cv]
-<span class="c-green">langs:</span>   [C++, Python, JavaScript, HTML/CSS]
-<span class="c-green">stack:</span>   [ROS 2 Humble, PCL, YOLOv11, React]
-<span class="c-green">status:</span>  <span class="c-emerald">BUILDING_AUTONOMOUS_SYSTEMS</span></code></pre>
+<span class="c-green">role:</span>    AI &amp; Robotics Software Engineer (TEKNOFEST Vice-Captain)
+<span class="c-green">focus:</span>   [gnss_denied_nav, lidar_pcl, sensor_fusion, cv]
+<span class="c-green">langs:</span>   [C++17, Python, SQL, JavaScript]
+<span class="c-green">stack:</span>   [ROS 2 Humble, Nav2, EKF, PCL, YOLO, Docker, Flask]
+<span class="c-green">hw:</span>      [Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055]
+<span class="c-green">status:</span>  <span class="c-emerald">BUILDING_RESILIENT_AUTONOMY</span></code></pre>
         </aside>
       </div>
     </section>
 
-    <!-- DOMAINS -->
+    <!-- 01 // DOMAINS -->
     <section id="domains" class="section">
       <div class="container">
         <div class="section-header">
@@ -142,40 +145,131 @@
             <div class="domain-icon">03</div>
             <h3 data-i18n="domains.d3Title">Sistem Programlama &amp; Linux</h3>
             <p data-i18n="domains.d3Desc">
-              Modern C++, CMake/Colcon derleme sistemleri, düşük gecikmeli veri işleme boru hatları ve Ubuntu Linux geliştirme ortamları.
+              Modern C++17, CMake/Colcon derleme sistemleri, Docker konteynerleri, düşük gecikmeli veri işleme boru hatları ve Ubuntu Linux geliştirme ortamları.
             </p>
           </article>
 
           <article class="domain-card">
             <div class="domain-icon">04</div>
-            <h3 data-i18n="domains.d4Title">Web &amp; Sunucusuz Uygulamalar</h3>
+            <h3 data-i18n="domains.d4Title">Web &amp; Kurumsal Uygulamalar</h3>
             <p data-i18n="domains.d4Desc">
-              React, modern JavaScript ve Firebase REST API ile hızlı, kullanıcı odaklı web arayüzleri ve ortak çalışma araçları.
+              Python Flask, PostgreSQL, React ve modern JavaScript ile yüksek performanslı full-stack web platformları ve CAD görüntüleyici entegrasyonları.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- 02 // EXPERIENCE & LEADERSHIP -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="experience.tag">02 // DENEYİM &amp; LİDERLİK</span>
+          <h2 class="section-title" data-i18n="experience.title">Deneyim &amp; Takım Liderliği</h2>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-org" data-i18n="experience.e1Org">Kapsül RACLAB SIGUN — TEKNOFEST Otonom Araç Takımı</h3>
+                <div class="exp-role" data-i18n="experience.e1Role">Kaptan Yardımcısı &amp; Yapay Zeka Yazılım Mühendisi</div>
+              </div>
+              <span class="exp-badge">TEKNOFEST</span>
+            </div>
+            <p class="exp-desc" data-i18n="experience.e1Desc">
+              Özel YOLO trafik işareti tespit boru hattı, 3B LiDAR engel sınıflandırma, ROS 2 SLAM harita optimizasyonu ve Gazebo simülasyonundan gerçek araca (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC) entegrasyon.
+            </p>
+            <div class="chip-row">
+              <span class="chip">ROS 2 Humble</span>
+              <span class="chip">YOLO</span>
+              <span class="chip">LiDAR</span>
+              <span class="chip">SLAM</span>
+              <span class="chip">NVIDIA Jetson</span>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-org">Mecprom Makine Sanayii ve Ticaret A.Ş.</h3>
+                <div class="exp-role" data-i18n="experience.e2Role">Yazılım Mühendisliği Stajyeri (Yaz 2026)</div>
+              </div>
+              <span class="exp-badge exp-badge-emerald">MECNET</span>
+            </div>
+            <p class="exp-desc" data-i18n="experience.e2Desc">
+              MECNET kurumsal web platformu için Python Flask, PostgreSQL ve JavaScript ile full-stack modüller geliştirdim; tarayıcı tabanlı 2B DXF ve 3B STEP CAD görüntüleyicilerini entegre ettim.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Python Flask</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">2D DXF / 3D STEP</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 // PROJECTS -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header projects-header">
           <div>
-            <span class="section-tag" data-i18n="projects.tag">02 // AÇIK KAYNAK PROJELER</span>
-            <h2 class="section-title" data-i18n="projects.title">Öne Çıkan GitHub Repoları</h2>
+            <span class="section-tag" data-i18n="projects.tag">03 // PROJELER</span>
+            <h2 class="section-title" data-i18n="projects.title">Öne Çıkan Sistemler &amp; GitHub Repoları</h2>
           </div>
 
           <div class="filter-tabs" role="tablist" aria-label="Project categories">
             <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.fAll">Tümü</button>
-            <button type="button" class="filter-btn" data-filter="robotics" data-i18n="projects.fRobotics">Robotik &amp; CV</button>
-            <button type="button" class="filter-btn" data-filter="web" data-i18n="projects.fWeb">Web</button>
+            <button type="button" class="filter-btn" data-filter="robotics" data-i18n="projects.fRobotics">Robotik &amp; Otonomi</button>
+            <button type="button" class="filter-btn" data-filter="ai" data-i18n="projects.fAi">Yapay Zeka &amp; CV</button>
+            <button type="button" class="filter-btn" data-filter="web" data-i18n="projects.fWeb">Web &amp; Sistem</button>
           </div>
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <!-- 1. lidar_filter_node -->
-          <article class="project-card featured" data-category="robotics" data-repo="lidar_filter_node">
+          <!-- Case Study 1: GNSS-Denied Navigation -->
+          <article class="project-card featured" data-categories="robotics ai">
+            <div class="project-top">
+              <span class="lang-badge lang-thesis" data-i18n="projects.badgeThesis">Bitirme Projesi</span>
+              <span class="case-tag" data-i18n="projects.caseStudy">Sistem Mimarisi</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.c1Title">GNSS-Denied Otonom Navigasyon &amp; Spoofing Tespiti</h3>
+            <p class="project-desc" data-i18n="projects.c1Desc">
+              ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ve Semantic SLAM'e otonom geçiş yapan navigasyon mimarisi.
+            </p>
+            <div class="chip-row">
+              <span class="chip">ROS 2 Humble</span>
+              <span class="chip">Docker</span>
+              <span class="chip">EKF</span>
+              <span class="chip">Semantic SLAM</span>
+              <span class="chip">ML</span>
+            </div>
+            <span class="project-passive-badge" data-i18n="projects.c1Foot">Bitirme Projesi • Vaka Çalışması</span>
+          </article>
+
+          <!-- Case Study 2: Autonomous Factory Security Robot -->
+          <article class="project-card featured" data-categories="robotics">
+            <div class="project-top">
+              <span class="lang-badge lang-sim" data-i18n="projects.badgeSim">Simülasyon</span>
+              <span class="case-tag">Gazebo 11</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.c2Title">Otonom Fabrika Güvenlik Robotu (Neor Mini Ackermann)</h3>
+            <p class="project-desc" data-i18n="projects.c2Desc">
+              ROS 2 Humble ve Gazebo 11 ortamında SLAM Toolbox haritalama, 44 noktalı Nav2 otonom devriye rotası ve C++17 tabanlı LiDAR-kamera dinamik engel tespiti.
+            </p>
+            <div class="chip-row">
+              <span class="chip">C++17</span>
+              <span class="chip">Nav2</span>
+              <span class="chip">SLAM Toolbox</span>
+              <span class="chip">Gazebo 11</span>
+            </div>
+            <span class="project-passive-badge" data-i18n="projects.c2Foot">Simülasyon • Vaka Çalışması</span>
+          </article>
+
+          <!-- Repo 1: lidar_filter_node -->
+          <article class="project-card" data-categories="robotics" data-repo="lidar_filter_node">
             <div class="project-top">
               <span class="lang-badge lang-cpp">C++</span>
               <span class="star-count" data-stars="lidar_filter_node"></span>
@@ -195,8 +289,8 @@
             </a>
           </article>
 
-          <!-- 2. yolov11_detection -->
-          <article class="project-card" data-category="robotics" data-repo="yolov11_detection">
+          <!-- Repo 2: yolov11_detection -->
+          <article class="project-card" data-categories="ai robotics" data-repo="yolov11_detection">
             <div class="project-top">
               <span class="lang-badge lang-cpp">C++</span>
               <span class="star-count" data-stars="yolov11_detection"></span>
@@ -215,8 +309,8 @@
             </a>
           </article>
 
-          <!-- 3. line_following -->
-          <article class="project-card" data-category="robotics" data-repo="line_following">
+          <!-- Repo 3: line_following -->
+          <article class="project-card" data-categories="robotics ai" data-repo="line_following">
             <div class="project-top">
               <span class="lang-badge lang-py">Python</span>
               <span class="star-count" data-stars="line_following"></span>
@@ -235,8 +329,8 @@
             </a>
           </article>
 
-          <!-- 4. color_following -->
-          <article class="project-card" data-category="robotics" data-repo="color_following">
+          <!-- Repo 4: color_following -->
+          <article class="project-card" data-categories="robotics ai" data-repo="color_following">
             <div class="project-top">
               <span class="lang-badge lang-py">Python</span>
               <span class="star-count" data-stars="color_following"></span>
@@ -255,8 +349,8 @@
             </a>
           </article>
 
-          <!-- 5. Duo_planner -->
-          <article class="project-card" data-category="web" data-repo="Duo_planner">
+          <!-- Repo 5: Duo_planner -->
+          <article class="project-card" data-categories="web" data-repo="Duo_planner">
             <div class="project-top">
               <span class="lang-badge lang-html">HTML / JS</span>
               <span class="star-count" data-stars="Duo_planner"></span>
@@ -275,8 +369,8 @@
             </a>
           </article>
 
-          <!-- 6. react-projelerim -->
-          <article class="project-card" data-category="web" data-repo="react-projelerim">
+          <!-- Repo 6: react-projelerim -->
+          <article class="project-card" data-categories="web" data-repo="react-projelerim">
             <div class="project-top">
               <span class="lang-badge lang-js">JavaScript</span>
               <span class="star-count" data-stars="react-projelerim"></span>
@@ -298,47 +392,51 @@
       </div>
     </section>
 
-    <!-- TECH STACK -->
+    <!-- 04 // TECH STACK -->
     <section id="stack" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag" data-i18n="stack.tag">03 // TEKNOLOJİ YIĞINI</span>
+          <span class="section-tag" data-i18n="stack.tag">04 // TEKNOLOJİ YIĞINI</span>
           <h2 class="section-title" data-i18n="stack.title">Araçlar &amp; Teknolojiler</h2>
         </div>
 
         <div class="stack-grid">
           <div class="stack-group">
-            <h3 data-i18n="stack.g1">Robotik &amp; Algılama</h3>
+            <h3 data-i18n="stack.g1">Robotik &amp; Otonomi</h3>
             <div class="chip-row">
               <span class="chip">ROS 2 Humble</span>
+              <span class="chip">Nav2</span>
+              <span class="chip">SLAM Toolbox</span>
+              <span class="chip">robot_localization (EKF)</span>
               <span class="chip">PCL</span>
               <span class="chip">Eigen</span>
-              <span class="chip">LiDAR Processing</span>
-              <span class="chip">Sensor Fusion</span>
-              <span class="chip">Kalman Filter</span>
+              <span class="chip">Gazebo / RViz2</span>
+              <span class="chip">Jetson Orin/TX2</span>
             </div>
           </div>
 
           <div class="stack-group">
-            <h3 data-i18n="stack.g2">Diller &amp; Bilgisayarlı Görü</h3>
+            <h3 data-i18n="stack.g2">Yapay Zeka &amp; Sistem</h3>
             <div class="chip-row">
-              <span class="chip">C++</span>
+              <span class="chip">C++17</span>
               <span class="chip">Python</span>
-              <span class="chip">YOLOv11</span>
+              <span class="chip">YOLOv8 / YOLOv11</span>
               <span class="chip">OpenCV</span>
-              <span class="chip">CMake</span>
-              <span class="chip">Colcon</span>
+              <span class="chip">Scikit-learn</span>
+              <span class="chip">Docker</span>
+              <span class="chip">CMake / Colcon</span>
+              <span class="chip">Ubuntu 22.04</span>
             </div>
           </div>
 
           <div class="stack-group">
-            <h3 data-i18n="stack.g3">Web &amp; Platform</h3>
+            <h3 data-i18n="stack.g3">Web &amp; Veri</h3>
             <div class="chip-row">
+              <span class="chip">Flask</span>
+              <span class="chip">PostgreSQL</span>
               <span class="chip">React</span>
               <span class="chip">JavaScript</span>
-              <span class="chip">HTML5 / CSS3</span>
-              <span class="chip">Firebase REST API</span>
-              <span class="chip">Ubuntu Linux</span>
+              <span class="chip">PyQt5</span>
               <span class="chip">Git / GitHub</span>
             </div>
           </div>
@@ -346,19 +444,25 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <!-- 05 // CONTACT -->
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-card">
-          <span class="section-tag" data-i18n="contact.tag">04 // İLETİŞİM</span>
+          <span class="section-tag" data-i18n="contact.tag">05 // İLETİŞİM</span>
           <h2 class="section-title" data-i18n="contact.title">Birlikte Çalışalım</h2>
           <p class="contact-desc" data-i18n="contact.desc">
-            Otonom sistemler, robotik projeler veya yazılım iş birlikleri için bana GitHub ya da e-posta üzerinden ulaşabilirsiniz.
+            Otonom sistemler, robotik projeler veya yazılım iş birlikleri için bana GitHub, LinkedIn, Medium ya da e-posta üzerinden ulaşabilirsiniz.
           </p>
 
           <div class="contact-actions">
             <a href="https://github.com/Ssnrgz" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               github.com/Ssnrgz
+            </a>
+            <a href="https://www.linkedin.com/in/sevval-eymen-nergiz/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn
+            </a>
+            <a href="https://medium.com/@Ssnrgz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Medium
             </a>
             <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="jen.je00@gmail.com">
               <span id="copy-email-label">jen.je00@gmail.com</span>
