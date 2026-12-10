@@ -47,7 +47,7 @@ const translations = {
     'projects.caseStudy': 'Sistem Mimarisi',
     'projects.c1Title': 'GNSS-Denied Otonom Navigasyon & Spoofing Tespiti',
     'projects.c1Desc':
-      "ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ve Semantic SLAM'e otonom geçiş yapan navigasyon mimarisi.",
+      'ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ile yerel sensörlere otonom geçiş yapan navigasyon mimarisi.',
     'projects.c1Foot': 'Bitirme Projesi • Vaka Çalışması',
     'projects.c2Title': 'Otonom Fabrika Güvenlik Robotu (Neor Mini Ackermann)',
     'projects.c2Desc':
@@ -125,7 +125,7 @@ const translations = {
     'projects.caseStudy': 'System Architecture',
     'projects.c1Title': 'GNSS-Denied Autonomous Navigation & Spoofing Detection',
     'projects.c1Desc':
-      'Resilient navigation architecture on ROS 2 Humble & Docker featuring real-time ML-based GNSS trust scoring and seamless failover to LiDAR + EKF sensor fusion and Semantic SLAM.',
+      'Resilient navigation architecture on ROS 2 Humble & Docker featuring real-time ML-based GNSS trust scoring and seamless failover to local sensors with LiDAR + EKF sensor fusion.',
     'projects.c1Foot': 'Senior Thesis • Case Study',
     'projects.c2Title': 'Autonomous Factory Security Robot (Neor Mini Ackermann)',
     'projects.c2Desc':
