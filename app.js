@@ -266,7 +266,7 @@ function initLidarCanvas() {
     const maxR = Math.max(width, height) * 0.55;
 
     // Concentric LiDAR rings
-    ctx.strokeStyle = 'rgba(34, 211, 238, 0.06)';
+    ctx.strokeStyle = 'rgba(99, 102, 241, 0.07)';
     ctx.lineWidth = 1;
     for (let r = 110; r < maxR; r += 110) {
       ctx.beginPath();
@@ -278,10 +278,10 @@ function initLidarCanvas() {
     const sx = cx + Math.cos(angle) * maxR;
     const sy = cy + Math.sin(angle) * maxR;
     const grad = ctx.createLinearGradient(cx, cy, sx, sy);
-    grad.addColorStop(0, 'rgba(34, 211, 238, 0.25)');
-    grad.addColorStop(1, 'rgba(16, 185, 129, 0)');
+    grad.addColorStop(0, 'rgba(96, 165, 250, 0.22)');
+    grad.addColorStop(1, 'rgba(99, 102, 241, 0)');
     ctx.strokeStyle = grad;
-    ctx.lineWidth = 1.5;
+    ctx.lineWidth = 1.25;
     ctx.beginPath();
     ctx.moveTo(cx, cy);
     ctx.lineTo(sx, sy);
@@ -296,12 +296,12 @@ function initLidarCanvas() {
       while (diff < 0) diff += Math.PI * 2;
       while (diff >= Math.PI * 2) diff -= Math.PI * 2;
 
-      const boost = diff < 0.45 ? (1 - diff / 0.45) * 0.65 : 0;
+      const boost = diff < 0.45 ? (1 - diff / 0.45) * 0.55 : 0;
       ctx.fillStyle = boost > 0.15
-        ? `rgba(34, 211, 238, ${Math.min(0.9, pt.alpha + boost)})`
-        : `rgba(148, 163, 184, ${pt.alpha})`;
+        ? `rgba(147, 197, 253, ${Math.min(0.85, pt.alpha + boost)})`
+        : `rgba(148, 163, 204, ${pt.alpha * 0.8})`;
       ctx.beginPath();
-      ctx.arc(pt.x, pt.y, pt.r + boost * 1.3, 0, Math.PI * 2);
+      ctx.arc(pt.x, pt.y, pt.r + boost * 1.1, 0, Math.PI * 2);
       ctx.fill();
     }
 
