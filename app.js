@@ -42,9 +42,14 @@ const translations = {
     'projects.fRobotics': 'Robotik & Otonomi',
     'projects.fAi': 'Yapay Zeka & CV',
     'projects.fWeb': 'Web & Sistem',
+    'projects.badgeHw': 'Gerçek Araç',
     'projects.badgeThesis': 'Bitirme Projesi',
     'projects.badgeSim': 'Simülasyon',
     'projects.caseStudy': 'Sistem Mimarisi',
+    'projects.c0Title': 'Otonom 1/10 Ackermann Yarış Aracı (Jetson TX2)',
+    'projects.c0Desc':
+      'Jetson TX2 üzerinde ROS 2 Humble & C++17 ile çalışan 4-sensörlü EKF (2× BNO055 IMU, rf2o LiDAR, VESC), çift haritalı AMCL + Nav2 (SmacPlannerHybrid, RegulatedPurePursuit) ve 2 turlu durak + park görevi (Docker).',
+    'projects.watchDemo': 'Demo Videosu ▶',
     'projects.c1Title': 'GNSS-Denied Otonom Navigasyon & Spoofing Tespiti',
     'projects.c1Desc':
       'ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ile yerel sensörlere otonom geçiş yapan navigasyon mimarisi.',
@@ -120,9 +125,14 @@ const translations = {
     'projects.fRobotics': 'Robotics & Autonomy',
     'projects.fAi': 'AI & CV',
     'projects.fWeb': 'Web & Systems',
+    'projects.badgeHw': 'Real Vehicle',
     'projects.badgeThesis': 'Senior Thesis',
     'projects.badgeSim': 'Simulation',
     'projects.caseStudy': 'System Architecture',
+    'projects.c0Title': 'Autonomous 1/10 Ackermann Racecar (Jetson TX2)',
+    'projects.c0Desc':
+      'ROS 2 Humble & C++17 stack on Jetson TX2 featuring 4-sensor EKF (2× BNO055 IMU, rf2o LiDAR, VESC), dual-map AMCL + Nav2 (SmacPlannerHybrid, RegulatedPurePursuit), and a 2-lap stop + park mission packaged in Docker.',
+    'projects.watchDemo': 'Demo Video ▶',
     'projects.c1Title': 'GNSS-Denied Autonomous Navigation & Spoofing Detection',
     'projects.c1Desc':
       'Resilient navigation architecture on ROS 2 Humble & Docker featuring real-time ML-based GNSS trust scoring and seamless failover to local sensors with LiDAR + EKF sensor fusion.',

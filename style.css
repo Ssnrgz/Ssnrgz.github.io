@@ -568,6 +568,7 @@ body {
 .lang-html { background: rgba(148, 163, 184, 0.14); color: #cbd5e1; }
 .lang-thesis { background: rgba(99, 102, 241, 0.18); color: #a5b4fc; }
 .lang-sim { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+.lang-hw { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
 
 .case-tag {
   font-family: 'JetBrains Mono', monospace;
@@ -640,6 +641,26 @@ body {
 .project-link:hover {
   color: var(--violet);
   text-decoration: underline;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: auto;
+}
+
+.project-links .project-link {
+  margin-top: 0;
+}
+
+.project-link-video {
+  color: #fca5a5;
+}
+
+.project-link-video:hover {
+  color: #f87171;
 }
 
 /* Stack */
