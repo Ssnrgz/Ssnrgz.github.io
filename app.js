@@ -59,16 +59,17 @@ const translations = {
       'ROS 2 Humble ve Gazebo 11 ortamında SLAM Toolbox haritalama, 44 noktalı Nav2 otonom devriye rotası ve C++17 tabanlı LiDAR-kamera dinamik engel tespiti.',
     'projects.c2Foot': 'Simülasyon • Vaka Çalışması',
     'projects.viewRepo': 'Repoyu İncele →',
+    'projects.privateRepo': '🔒 Kaynak kod gizli · talep üzerine paylaşılır',
     'projects.p1Desc':
       'ROS 2 Humble & PCL tabanlı modüler 3B LiDAR filtreleme düğümü. Eğim telafisi, LiDAR yüksekliğine göre zemin/tavan kesme, ego-box, menzil, Voxel Grid, SOR ve dinamik parametre doğrulama içerir.',
     'projects.p2Desc':
-      'C++ ile geliştirilmiş yüksek performanslı YOLOv11 gerçek zamanlı nesne tespit uygulaması. Otonom algılama sistemlerinde düşük gecikmeli çıkarım (inference) odaklıdır.',
+      'ROS 1 Noetic ve ROS 2 Humble için tek kaynaktan derlenen C++17 YOLO11 tespit paketi. OpenCV DNN veya ONNX Runtime arka ucu, vision_msgs çıktısı, gtest testleri ve iki dağıtım için CI.',
     'projects.p3Desc':
       'Otonom araç ve mobil robotlar için görüntü işleme tabanlı şerit / çizgi takip algoritması. Kamera akışından yol ekseni çıkarımı ve yönlendirme kontrolü sağlar.',
     'projects.p4Desc':
       'Renk uzayı segmentasyonu ile hedef nesne tespiti ve otonom takip sistemi. Gerçek zamanlı hedef merkezleme ve hareket yönlendirme için tasarlanmıştır.',
     'projects.p5Desc':
-      'İki kişi için tasarlanmış, Firebase REST API kullanan sunucusuz (serverless) dijital ortak ajanda ve hafıza merkezi.',
+      'İki kişilik ortak ajanda: Firebase Auth ve emulator ile test edilen Security Rules, tiplenmiş vanilla JS, Playwright testleri, PWA ve testlere bağlı yayın.',
     'projects.p6Desc':
       'Modern bileşen mimarisi, durum yönetimi ve etkileşimli arayüz pratiklerini içeren React frontend projeleri koleksiyonu.',
     'stack.tag': '04 // TEKNOLOJİ YIĞINI',
@@ -142,16 +143,17 @@ const translations = {
       'SLAM Toolbox mapping, 44-waypoint Nav2 autonomous patrolling, and C++17 LiDAR-camera dynamic obstacle detection on the Neor Mini Ackermann platform in Gazebo 11.',
     'projects.c2Foot': 'Simulation • Case Study',
     'projects.viewRepo': 'View Repository →',
+    'projects.privateRepo': '🔒 Source is private · available on request',
     'projects.p1Desc':
       'Modular ROS 2 Humble & PCL 3D LiDAR filtering node featuring tilt compensation, height-based ground/ceiling removal, ego-box crop, range filtering, Voxel Grid, SOR, and runtime parameter validation.',
     'projects.p2Desc':
-      'High-performance C++ real-time object detection application powered by YOLOv11, designed for low-latency autonomous perception.',
+      'C++17 YOLO11 detection package built from one source tree for ROS 1 Noetic and ROS 2 Humble. OpenCV DNN or ONNX Runtime backends, vision_msgs output, gtest suite and CI on both distros.',
     'projects.p3Desc':
       'Vision-based lane and line-following algorithm for autonomous mobile robots, extracting path geometry and steering guidance from camera frames.',
     'projects.p4Desc':
       'Color-space segmentation and autonomous target-following system built for real-time object centering and motion control.',
     'projects.p5Desc':
-      'Serverless digital shared planner and memory hub designed for two people, backed by the Firebase REST API.',
+      'Shared agenda for two: Firebase Auth with emulator-tested Security Rules, type-checked vanilla JS, Playwright tests, PWA and a test-gated deploy.',
     'projects.p6Desc':
       'Collection of React frontend applications exploring modern component architecture, state management, and interactive UI patterns.',
     'stack.tag': '04 // TECH STACK',
