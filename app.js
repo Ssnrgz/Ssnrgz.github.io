@@ -28,14 +28,22 @@ const translations = {
     'domains.d4Desc':
       'Python Flask, PostgreSQL, React ve modern JavaScript ile yüksek performanslı full-stack web platformları ve CAD görüntüleyici entegrasyonları.',
     'experience.tag': '02 // DENEYİM & LİDERLİK',
-    'experience.title': 'Deneyim & Takım Liderliği',
+    'experience.title': 'Deneyim, Ödüller & Eğitim',
     'experience.e1Org': 'Kapsül RACLAB SIGUN — TEKNOFEST Otonom Araç Takımı',
-    'experience.e1Role': 'Kaptan Yardımcısı & Yapay Zeka Yazılım Mühendisi',
+    'experience.e1Role': 'Kaptan Yardımcısı & Yapay Zeka Yazılım Mühendisi · 2024–2025',
     'experience.e1Desc':
-      'Özel YOLO trafik işareti tespit boru hattı, 3B LiDAR engel sınıflandırma, ROS 2 SLAM harita optimizasyonu ve Gazebo simülasyonundan gerçek araca (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC) entegrasyon.',
-    'experience.e2Role': 'Yazılım Mühendisliği Stajyeri (Yaz 2026)',
+      'Kendi oluşturduğum kamera veri setiyle eğitilen gerçek zamanlı YOLO trafik levhası tespiti, sabit ve hareketli engelleri ayıran 3B LiDAR algılama, SLAM haritasında elle düzenleme ve optimizasyon. Tüm algoritmalar önce Gazebo\'da doğrulanıp gerçek araca (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC) entegre edildi.',
+    'experience.e2Role': 'Full-Stack Yazılım Stajyeri · Temmuz–Ağustos 2026',
     'experience.e2Desc':
-      'MECNET kurumsal web platformu için Python Flask, PostgreSQL ve JavaScript ile full-stack modüller geliştirdim; tarayıcı tabanlı 2B DXF ve 3B STEP CAD görüntüleyicilerini entegre ettim.',
+      'MECNET kurumsal web uygulamasında Python (Flask) ve PostgreSQL ile kalite, sipariş planlama ve depo stok modüllerine API\'ler geliştirdim, sorguları optimize ettim. Tarayıcıda 2B DXF ve 3B STEP/STL görüntüleyiciyi entegre ettim ve şirket içi eğitim platformu Mecprom Akademi\'yi sıfırdan kurdum.',
+    'experience.e1Award':
+      '🏆 TEKNOFEST 2025 Robotaksi, Hazır Araç kategorisi: Türkiye 2.\'liği ve En Özgün Yazılım Ödülü. Parkuru kurallara uygun tamamlayan ilk takım olduk.',
+    'experience.eduOrg':
+      'Konya Teknik Üniversitesi',
+    'experience.eduRole':
+      'Bilgisayar Mühendisliği (Lisans) · 2023–devam ediyor',
+    'experience.eduDesc':
+      'İnsansız sistemler ve yapay zeka alanında uzmanlaşmayı hedefliyorum; otonom araç çalışmalarımı üniversitenin RACLAB topluluğunda yürütüyorum.',
     'projects.tag': '03 // PROJELER',
     'projects.title': 'Öne Çıkan Sistemler & GitHub Repoları',
     'projects.fAll': 'Tümü',
@@ -112,14 +120,22 @@ const translations = {
     'domains.d4Desc':
       'High-performance full-stack web platforms and browser-based CAD viewer integrations built with Python Flask, PostgreSQL, React, and modern JavaScript.',
     'experience.tag': '02 // EXPERIENCE & LEADERSHIP',
-    'experience.title': 'Experience & Team Leadership',
+    'experience.title': 'Experience, Awards & Education',
     'experience.e1Org': 'Kapsül RACLAB SIGUN — TEKNOFEST Autonomous Vehicle Team',
-    'experience.e1Role': 'Vice-Captain & AI Software Engineer',
+    'experience.e1Role': 'Vice-Captain & AI Software Engineer · 2024–2025',
     'experience.e1Desc':
-      'Custom YOLO traffic sign detection pipeline, 3D LiDAR obstacle classification, ROS 2 SLAM map optimization, and Gazebo-to-real-vehicle integration (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC).',
-    'experience.e2Role': 'Software Engineering Intern (Summer 2026)',
+      'Real-time YOLO traffic-sign detection trained on a camera dataset I built, 3D LiDAR perception that separates static from moving obstacles, and manual editing and optimisation of the SLAM map. Every algorithm was validated in Gazebo first, then integrated on the real vehicle (Jetson Orin/TX2, ZED Stereo, RPLIDAR A2, BNO055 IMU, VESC).',
+    'experience.e2Role': 'Full-Stack Software Intern · Jul–Aug 2026',
     'experience.e2Desc':
-      'Developed full-stack enterprise modules for the MECNET platform using Python Flask, PostgreSQL, and JavaScript, including browser-based 2D DXF and 3D STEP CAD viewers.',
+      'Built APIs for the quality, order-planning and warehouse-stock modules of the MECNET enterprise web app with Python (Flask) and PostgreSQL and optimised its queries. Integrated an in-browser 2D DXF and 3D STEP/STL viewer and built the company\'s training platform, Mecprom Akademi, from scratch.',
+    'experience.e1Award':
+      '🏆 TEKNOFEST 2025 Robotaxi, Ready-Vehicle category: 2nd place in Türkiye and the Most Original Software Award, as the first team to complete the course within the rules.',
+    'experience.eduOrg':
+      'Konya Technical University',
+    'experience.eduRole':
+      'B.Sc. Computer Engineering · 2023–present',
+    'experience.eduDesc':
+      'Focusing on unmanned systems and AI; my autonomous-vehicle work runs in the university\'s RACLAB community.',
     'projects.tag': '03 // PROJECTS',
     'projects.title': 'Featured Systems & GitHub Repositories',
     'projects.fAll': 'All',
