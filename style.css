@@ -477,6 +477,20 @@ body {
   margin-bottom: 0;
 }
 
+.experience-card-wide {
+  grid-column: 1 / -1;
+}
+
+.exp-award {
+  margin: -0.4rem 0 1.2rem;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.86rem;
+  color: var(--text);
+  border-left: 3px solid var(--violet);
+  background: rgba(99, 102, 241, 0.08);
+  border-radius: 0 8px 8px 0;
+}
+
 /* Projects */
 .projects-header {
   display: flex;
