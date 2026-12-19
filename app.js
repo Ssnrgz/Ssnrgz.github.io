@@ -65,13 +65,13 @@ const translations = {
     'projects.p2Desc':
       'ROS 1 Noetic ve ROS 2 Humble için tek kaynaktan derlenen C++17 YOLO11 tespit paketi. OpenCV DNN veya ONNX Runtime arka ucu, vision_msgs çıktısı, gtest testleri ve iki dağıtım için CI.',
     'projects.p3Desc':
-      'Otonom araç ve mobil robotlar için görüntü işleme tabanlı şerit / çizgi takip algoritması. Kamera akışından yol ekseni çıkarımı ve yönlendirme kontrolü sağlar.',
+      'TurtleBot3 için ROS 2 Humble şerit takibi ve dur tabelası tespiti (OpenCV). Şerit ya da görüntü verisi kesildiğinde robotu durdurur; birim testleri ve CI içerir.',
     'projects.p4Desc':
-      'Renk uzayı segmentasyonu ile hedef nesne tespiti ve otonom takip sistemi. Gerçek zamanlı hedef merkezleme ve hareket yönlendirme için tasarlanmıştır.',
+      'TurtleBot3 için ROS 2 Humble renkli hedef takibi: OpenCV ile parametrik HSV tespiti ve LiDAR durma mesafesi. Taze veri yokken ileri gitmez; testler ve CI içerir.',
     'projects.p5Desc':
       'İki kişilik ortak ajanda: Firebase Auth ve emulator ile test edilen Security Rules, tiplenmiş vanilla JS, Playwright testleri, PWA ve testlere bağlı yayın.',
     'projects.p6Desc':
-      'Modern bileşen mimarisi, durum yönetimi ve etkileşimli arayüz pratiklerini içeren React frontend projeleri koleksiyonu.',
+      'React + Vite ile iki uygulama: kitap takipçisi ve iş başvurusu takipçisi (LocalStorage, Recharts grafikleri, Tailwind CSS). Her PR\'da lint ve build çalışır.',
     'stack.tag': '04 // TEKNOLOJİ YIĞINI',
     'stack.title': 'Araçlar & Teknolojiler',
     'stack.g1': 'Robotik & Otonomi',
@@ -149,13 +149,13 @@ const translations = {
     'projects.p2Desc':
       'C++17 YOLO11 detection package built from one source tree for ROS 1 Noetic and ROS 2 Humble. OpenCV DNN or ONNX Runtime backends, vision_msgs output, gtest suite and CI on both distros.',
     'projects.p3Desc':
-      'Vision-based lane and line-following algorithm for autonomous mobile robots, extracting path geometry and steering guidance from camera frames.',
+      'ROS 2 Humble lane following and stop-sign detection for TurtleBot3 with OpenCV. The robot stops whenever the line or vision data is lost; unit tests and CI.',
     'projects.p4Desc':
-      'Color-space segmentation and autonomous target-following system built for real-time object centering and motion control.',
+      'ROS 2 Humble colour-target following for TurtleBot3: parameterised HSV detection with OpenCV and a LiDAR stop distance. Never drives forward without fresh data; tests and CI.',
     'projects.p5Desc':
       'Shared agenda for two: Firebase Auth with emulator-tested Security Rules, type-checked vanilla JS, Playwright tests, PWA and a test-gated deploy.',
     'projects.p6Desc':
-      'Collection of React frontend applications exploring modern component architecture, state management, and interactive UI patterns.',
+      'Two React + Vite apps: a book tracker and a job-application tracker (LocalStorage, Recharts, Tailwind CSS); lint and build on every PR.',
     'stack.tag': '04 // TECH STACK',
     'stack.title': 'Tools & Technologies',
     'stack.g1': 'Robotics & Autonomy',
