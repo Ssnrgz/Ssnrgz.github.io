@@ -76,6 +76,10 @@ const translations = {
       'Diferansiyel sürüşlü robotlar için C++17 ve Eigen ile sıfırdan yazılmış EKF: tekerlek odometrisini IMU jiroskobuyla birleştirir, Joseph formu ve LDLᵀ çözümü kullanır; robot_localization kullanılmadı. Testler ve CI içerir.',
     'projects.p8Desc':
       'Tam boy bir Ackermann aracı için tünelli, bariyerli yarış pisti senaryosu (Gazebo 11). Hazır ROS 2 paketlerini (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) kopyalamadan bu senaryoya göre ayarlar; harita üretici ve testler içerir.',
+    'projects.liveApp': 'Canlı Uygulama ↗',
+    'projects.liveBooks': 'Kitap Takipçisi ↗',
+    'projects.liveJobs': 'İş Başvurusu Takipçisi ↗',
+    'footer.siteSource': 'Bu sitenin kaynak kodu',
     'projects.p3Desc':
       'TurtleBot3 için ROS 2 Humble şerit takibi ve dur tabelası tespiti (OpenCV). Şerit ya da görüntü verisi kesildiğinde robotu durdurur; birim testleri ve CI içerir.',
     'projects.p4Desc':
@@ -172,6 +176,10 @@ const translations = {
       'Extended Kalman Filter written from scratch in C++17/Eigen for differential-drive robots: fuses wheel odometry with an IMU gyro, Joseph-form covariance and an LDLᵀ solve instead of a matrix inverse; no robot_localization. Tests and CI.',
     'projects.p8Desc':
       'Race-track scenario with a tunnel and barriers for a full-size Ackermann car in Gazebo 11. Configures off-the-shelf ROS 2 stacks (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) for it without copying them; map generator and tests included.',
+    'projects.liveApp': 'Live App ↗',
+    'projects.liveBooks': 'Book Tracker ↗',
+    'projects.liveJobs': 'Job Tracker ↗',
+    'footer.siteSource': 'Source of this site',
     'projects.p3Desc':
       'ROS 2 Humble lane following and stop-sign detection for TurtleBot3 with OpenCV. The robot stops whenever the line or vision data is lost; unit tests and CI.',
     'projects.p4Desc':
