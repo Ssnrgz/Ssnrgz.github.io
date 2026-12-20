@@ -62,9 +62,9 @@ const translations = {
     'projects.c1Desc':
       'ROS 2 Humble ve Docker üzerinde gerçek zamanlı makine öğrenmesi tabanlı GNSS güven skoru hesaplayan, sinyal bozulmasında LiDAR + EKF sensör füzyonu ile yerel sensörlere otonom geçiş yapan navigasyon mimarisi.',
     'projects.c1Foot': 'Bitirme Projesi • Vaka Çalışması',
-    'projects.c2Title': 'Otonom Fabrika Güvenlik Robotu (Neor Mini Ackermann)',
+    'projects.c2Title': 'Otonom Fabrika Güvenlik Robotu (özgün Ackermann rover)',
     'projects.c2Desc':
-      'ROS 2 Humble ve Gazebo 11 ortamında SLAM Toolbox haritalama, 44 noktalı Nav2 otonom devriye rotası ve C++17 tabanlı LiDAR-kamera dinamik engel tespiti.',
+      'AWS deposunda 17 noktalı Nav2 devriyesi (AMCL + Smac Hybrid, Ackermann kurtarma ağacı). C++17 tarama-harita eşleştirmesiyle haritada olmayan nesneleri bulup kamerayla fotoğraflar; 33 dakikalık testte 9 tam tur, 4/4 nesne, 0 yanlış alarm.',
     'projects.c2Foot': 'Simülasyon • Vaka Çalışması',
     'projects.viewRepo': 'Repoyu İncele →',
     'projects.privateRepo': '🔒 Kaynak kod gizli · talep üzerine paylaşılır',
@@ -72,6 +72,10 @@ const translations = {
       'ROS 2 Humble & PCL tabanlı modüler 3B LiDAR filtreleme düğümü. Eğim telafisi, LiDAR yüksekliğine göre zemin/tavan kesme, ego-box, menzil, Voxel Grid, SOR ve dinamik parametre doğrulama içerir.',
     'projects.p2Desc':
       'ROS 1 Noetic ve ROS 2 Humble için tek kaynaktan derlenen C++17 YOLO11 tespit paketi. OpenCV DNN veya ONNX Runtime arka ucu, vision_msgs çıktısı, gtest testleri ve iki dağıtım için CI.',
+    'projects.p7Desc':
+      'Diferansiyel sürüşlü robotlar için C++17 ve Eigen ile sıfırdan yazılmış EKF: tekerlek odometrisini IMU jiroskobuyla birleştirir, Joseph formu ve LDLᵀ çözümü kullanır; robot_localization kullanılmadı. Testler ve CI içerir.',
+    'projects.p8Desc':
+      'Tam boy bir Ackermann aracı için tünelli, bariyerli yarış pisti senaryosu (Gazebo 11). Hazır ROS 2 paketlerini (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) kopyalamadan bu senaryoya göre ayarlar; harita üretici ve testler içerir.',
     'projects.p3Desc':
       'TurtleBot3 için ROS 2 Humble şerit takibi ve dur tabelası tespiti (OpenCV). Şerit ya da görüntü verisi kesildiğinde robotu durdurur; birim testleri ve CI içerir.',
     'projects.p4Desc':
@@ -154,9 +158,9 @@ const translations = {
     'projects.c1Desc':
       'Resilient navigation architecture on ROS 2 Humble & Docker featuring real-time ML-based GNSS trust scoring and seamless failover to local sensors with LiDAR + EKF sensor fusion.',
     'projects.c1Foot': 'Senior Thesis • Case Study',
-    'projects.c2Title': 'Autonomous Factory Security Robot (Neor Mini Ackermann)',
+    'projects.c2Title': 'Autonomous Factory Security Robot (original Ackermann rover)',
     'projects.c2Desc':
-      'SLAM Toolbox mapping, 44-waypoint Nav2 autonomous patrolling, and C++17 LiDAR-camera dynamic obstacle detection on the Neor Mini Ackermann platform in Gazebo 11.',
+      '17-waypoint Nav2 patrol of the AWS warehouse (AMCL + Smac Hybrid, an Ackermann recovery tree). C++17 scan-to-map matching finds objects that are not on the map and photographs them; in a 33-minute test: 9 full laps, 4/4 objects, 0 false alarms.',
     'projects.c2Foot': 'Simulation • Case Study',
     'projects.viewRepo': 'View Repository →',
     'projects.privateRepo': '🔒 Source is private · available on request',
@@ -164,6 +168,10 @@ const translations = {
       'Modular ROS 2 Humble & PCL 3D LiDAR filtering node featuring tilt compensation, height-based ground/ceiling removal, ego-box crop, range filtering, Voxel Grid, SOR, and runtime parameter validation.',
     'projects.p2Desc':
       'C++17 YOLO11 detection package built from one source tree for ROS 1 Noetic and ROS 2 Humble. OpenCV DNN or ONNX Runtime backends, vision_msgs output, gtest suite and CI on both distros.',
+    'projects.p7Desc':
+      'Extended Kalman Filter written from scratch in C++17/Eigen for differential-drive robots: fuses wheel odometry with an IMU gyro, Joseph-form covariance and an LDLᵀ solve instead of a matrix inverse; no robot_localization. Tests and CI.',
+    'projects.p8Desc':
+      'Race-track scenario with a tunnel and barriers for a full-size Ackermann car in Gazebo 11. Configures off-the-shelf ROS 2 stacks (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) for it without copying them; map generator and tests included.',
     'projects.p3Desc':
       'ROS 2 Humble lane following and stop-sign detection for TurtleBot3 with OpenCV. The robot stops whenever the line or vision data is lost; unit tests and CI.',
     'projects.p4Desc':
