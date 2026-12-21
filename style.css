@@ -775,16 +775,6 @@ body {
   }
 }
 
-.project-private {
-  color: var(--text-muted);
-  cursor: default;
-}
-
-.project-private:hover {
-  color: var(--text-muted);
-  text-decoration: none;
-}
-
 .project-link-live {
   color: #86efac;
 }
