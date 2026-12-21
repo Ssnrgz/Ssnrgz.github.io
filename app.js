@@ -64,8 +64,8 @@ const translations = {
     'projects.c1Foot': 'Bitirme Projesi • Vaka Çalışması',
     'projects.c2Title': 'Otonom Fabrika Güvenlik Robotu (özgün Ackermann rover)',
     'projects.c2Desc':
-      'Dönem projesi. AWS deposunda 17 noktalı Nav2 devriyesi (AMCL + Smac Hybrid, Ackermann kurtarma ağacı). C++17 tarama-harita eşleştirmesiyle haritada olmayan nesneleri bulup kamerayla fotoğraflar; 33 dakikalık testte 9 tam tur, 4/4 nesne, 0 yanlış alarm.',
-    'projects.c2Foot': 'Dönem Projesi • Simülasyon',
+      'AWS deposunda 17 noktalı Nav2 devriyesi (AMCL + Smac Hybrid, Ackermann kurtarma ağacı). C++17 tarama-harita eşleştirmesiyle haritada olmayan nesneleri bulup kamerayla fotoğraflar; 33 dakikalık testte 9 tam tur, 4/4 nesne, 0 yanlış alarm.',
+    'projects.c2Foot': 'Simülasyon • Vaka Çalışması',
     'projects.viewRepo': 'Repoyu İncele →',
     'projects.p1Desc':
       'ROS 2 Humble & PCL tabanlı modüler 3B LiDAR filtreleme düğümü. Eğim telafisi, LiDAR yüksekliğine göre zemin/tavan kesme, ego-box, menzil, Voxel Grid, SOR ve dinamik parametre doğrulama içerir.',
@@ -74,7 +74,7 @@ const translations = {
     'projects.p7Desc':
       'Diferansiyel sürüşlü robotlar için C++17 ve Eigen ile sıfırdan yazılmış EKF: tekerlek odometrisini IMU jiroskobuyla birleştirir, Joseph formu ve LDLᵀ çözümü kullanır; robot_localization kullanılmadı. Testler ve CI içerir.',
     'projects.p8Desc':
-      'TEKNOFEST Robotaksi yarışması: tam boy bir Ackermann aracı için tünelli, bariyerli yarış pisti senaryosu (Gazebo 11). Hazır ROS 2 paketlerini (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) kopyalamadan bu senaryoya göre ayarlar; harita üretici ve testler içerir.',
+      'Tam boy bir Ackermann aracı için tünelli, bariyerli yarış pisti senaryosu (Gazebo 11). Hazır ROS 2 paketlerini (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) kopyalamadan bu senaryoya göre ayarlar; harita üretici ve testler içerir.',
     'projects.liveApp': 'Canlı Uygulama ↗',
     'projects.liveBooks': 'Kitap Takipçisi ↗',
     'projects.liveJobs': 'İş Başvurusu Takipçisi ↗',
@@ -163,8 +163,8 @@ const translations = {
     'projects.c1Foot': 'Senior Thesis • Case Study',
     'projects.c2Title': 'Autonomous Factory Security Robot (original Ackermann rover)',
     'projects.c2Desc':
-      'Term project. 17-waypoint Nav2 patrol of the AWS warehouse (AMCL + Smac Hybrid, an Ackermann recovery tree). C++17 scan-to-map matching finds objects that are not on the map and photographs them; in a 33-minute test: 9 full laps, 4/4 objects, 0 false alarms.',
-    'projects.c2Foot': 'Term Project • Simulation',
+      '17-waypoint Nav2 patrol of the AWS warehouse (AMCL + Smac Hybrid, an Ackermann recovery tree). C++17 scan-to-map matching finds objects that are not on the map and photographs them; in a 33-minute test: 9 full laps, 4/4 objects, 0 false alarms.',
+    'projects.c2Foot': 'Simulation • Case Study',
     'projects.viewRepo': 'View Repository →',
     'projects.p1Desc':
       'Modular ROS 2 Humble & PCL 3D LiDAR filtering node featuring tilt compensation, height-based ground/ceiling removal, ego-box crop, range filtering, Voxel Grid, SOR, and runtime parameter validation.',
@@ -173,7 +173,7 @@ const translations = {
     'projects.p7Desc':
       'Extended Kalman Filter written from scratch in C++17/Eigen for differential-drive robots: fuses wheel odometry with an IMU gyro, Joseph-form covariance and an LDLᵀ solve instead of a matrix inverse; no robot_localization. Tests and CI.',
     'projects.p8Desc':
-      'For the TEKNOFEST Robotaxi competition: a race-track scenario with a tunnel and barriers for a full-size Ackermann car in Gazebo 11. Configures off-the-shelf ROS 2 stacks (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) for it without copying them; map generator and tests included.',
+      'Race-track scenario with a tunnel and barriers for a full-size Ackermann car in Gazebo 11. Configures off-the-shelf ROS 2 stacks (Nav2, AMCL, slam_toolbox, robot_localization, LIO-SAM) for it without copying them; map generator and tests included.',
     'projects.liveApp': 'Live App ↗',
     'projects.liveBooks': 'Book Tracker ↗',
     'projects.liveJobs': 'Job Tracker ↗',
